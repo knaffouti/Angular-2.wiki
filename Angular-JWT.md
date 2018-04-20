@@ -1,0 +1,1 @@
+https://medium.com/@juliapassynkova/angular-springboot-jwt-integration-p-1-800a337a4e0
